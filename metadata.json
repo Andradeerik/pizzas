@@ -1,0 +1,6 @@
+{
+  "name": "Pizzas La Nueva",
+  "description": "Una aplicación web progresiva (PWA) moderna, rápida e intuitiva para personalizar y ordenar pizzas para llevar en Pizzas La Nueva.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

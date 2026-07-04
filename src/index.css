@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Immersive Dark Theme colors (Rose / Glow) */
+  --color-pizza-red-light: rgba(225, 29, 72, 0.12); /* rose-500 with 12% opacity */
+  --color-pizza-red: #e11d48; /* Vibrant neon rose-600 */
+  --color-pizza-red-dark: #881337; /* Deep rose-900 */
+  --color-pizza-yellow: #f59e0b; /* Golden crust amber-500 */
+  --color-pizza-yellow-light: rgba(245, 158, 11, 0.12);
+  --color-pizza-cream: #0a0a0a; /* Ultra dark background */
+  --color-pizza-charcoal: #ffffff; /* Bright white primary text */
+  --color-pizza-gold: #f59e0b;
+}
+
+@layer base {
+  body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    color: #ffffff;
+  }
+}
+
+/* Custom scrollbars for menus */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Custom animation classes */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Custom glows & text overrides for dark theme compatibility */
+.glow-rose {
+  box-shadow: 0 0 20px rgba(225, 29, 72, 0.35);
+}
+
+.glow-orange {
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+}
+
+/* Style overrides for inputs */
+input, textarea, select {
+  color-scheme: dark;
+}
